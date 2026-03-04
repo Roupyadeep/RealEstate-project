@@ -7,7 +7,7 @@ import os
 # ===============================
 # Gemini Configuration
 # ===============================
-genai.configure(api_key="AIzaSyBSKI_SURYTuLWjncPoVdo1rX1Q-kJD5u0")   # 🔴 Replace this
+genai.configure(api_key="Your Google Gemini key")   # 🔴 Replace this
 model_ai = genai.GenerativeModel("gemini-2.5-flash")
 
 # ===============================
@@ -87,4 +87,5 @@ def predict():
 # Run App
 # ===============================
 if __name__ == "__main__":
+
     app.run(debug=True)
